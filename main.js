@@ -10,9 +10,14 @@ function draw_rect(w, h) {
 }
 
 function inclusive_sum(a, b) {
-    // TODO: return the sum of all integers from a to b (inclusive).
-    //       If a > b, return -1.
-    return -1;
+    if (a > b) {
+        return -1;
+    }
+    let sum = 0;
+    for (let i = a; i <= b; i++) {
+        sum += i;
+    }
+    return sum;
 }
 
 console.log("[draw_rect] result: ");
