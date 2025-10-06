@@ -1,11 +1,11 @@
 function draw_rect(w, h) {
-    // TODO: draw a rectangle of width w and height h using '*'.
-    // Example:
-    // Input:  w = 5, h = 3
-    // Output:
-    // *****
-    // *****
-    // *****
+    for (let i = 0; i < h; i++) {
+        let row = "";
+        for (let j = 0; j < w; j++) {
+            row += "*";
+        }
+        console.log(row);
+    }
     return;
 }
 
