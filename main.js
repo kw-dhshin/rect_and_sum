@@ -14,10 +14,8 @@ function inclusive_sum(a, b) {
         return -1;
     }
     let sum = 0;
-    let i = a;
-    while (i <= b) {
+    for (let i = a; i <= b; i++) {
         sum += i;
-        i++;
     }
     return sum;
 }
